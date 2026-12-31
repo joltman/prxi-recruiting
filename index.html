@@ -135,6 +135,26 @@
   .email-box ul{margin:0;padding-left:1.15em;columns:2;column-gap:28px;font-size:.93rem;color:#ece8d2}
   .email-box li{margin-bottom:6px;break-inside:avoid}
 
+
+  /* Events */
+  .events{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .event{display:flex;flex-direction:column;background:var(--paper);border:2px solid var(--black);border-radius:var(--radius);padding:26px;box-shadow:6px 6px 0 var(--black)}
+  .event.featured{grid-column:1/-1;background:var(--gold)}
+  .event-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:6px}
+  .event h3{font-size:1.7rem}
+  .badge{background:var(--black);color:var(--gold);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+  .event .when{margin:0 0 16px;color:var(--muted);font-size:.97rem}
+  .event.featured .when{color:#3d3a22}
+  .elinks{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .event.featured .elinks{grid-template-columns:repeat(2,1fr)}
+  .elink{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 16px;border:2px solid var(--black);border-radius:12px;background:var(--cream);text-decoration:none;font-weight:700}
+  .elink small{display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:700}
+  .event.featured .elink{background:var(--paper)}
+  .elink:hover,.elink:focus-visible{background:var(--sky);outline:none}
+  .elink::after{content:"\2192";font-size:1.2rem}
+  .soon{margin:0;padding:14px 16px;border:2px dashed #b9b394;border-radius:12px;color:var(--muted);font-size:.95rem}
+  @media (max-width:900px){.events{grid-template-columns:1fr}.event.featured .elinks{grid-template-columns:1fr}}
+
   /* Rules */
   .rule-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
   .date-card{background:var(--gold);border:2px solid var(--black);border-radius:var(--radius);padding:28px;box-shadow:6px 6px 0 var(--black)}
@@ -180,8 +200,8 @@
       <ul>
         <li><a href="#resources">Resources</a></li>
         <li><a href="#timeline">Timeline</a></li>
-        <li><a href="#checklists">Checklists</a></li>
-        <li><a href="#showcases">Showcases</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#showcases">Playbook</a></li>
         <li><a href="#rules">Rules</a></li>
       </ul>
     </nav>
@@ -242,23 +262,17 @@
     </div>
 
     <h3 style="font-size:1.3rem;margin:0 0 14px">Build your profile</h3>
-    <div class="grid g3" style="margin-bottom:34px">
+    <div class="grid g2" style="margin-bottom:34px">
       <a class="card sand" href="https://docs.google.com/document/d/14iAMpZzL4l1eBFdNhH3Ne9YN8Qu5mKxlCroTy354TKM/edit" target="_blank" rel="noopener">
         <span class="tag">Guide</span><h3>Soccer Résumé Guide</h3>
         <p>What to include on your one-page résumé: academics, club, positions, contact and video link.</p><span class="go">Open guide</span></a>
       <a class="card sand" href="https://docs.google.com/document/d/1gVp1SrJpv8QOMnHDaopao7Hrd2Srl9bSj-AfSScvOuQ/edit" target="_blank" rel="noopener">
         <span class="tag">Guide</span><h3>Recruiting Video Tips</h3>
         <p>How to put together a 3–5 minute highlight reel coaches will actually watch.</p><span class="go">Open tips</span></a>
-      <a class="card sand" href="https://canva.link/p56mbr45u1ohk85" target="_blank" rel="noopener">
-        <span class="tag">Canva template</span><h3>Instagram Post Template</h3>
-        <p>Share your schedule and best clips with a clean, consistent look.</p><span class="go">Use template</span></a>
     </div>
 
-    <h3 style="font-size:1.3rem;margin:0 0 14px">Events, rules &amp; eligibility</h3>
-    <div class="grid g3">
-      <a class="card gold" href="https://canva.link/aftz6909kcpqaw1" target="_blank" rel="noopener">
-        <span class="tag">Showcase</span><h3>Showcase Flyer</h3>
-        <p>Event details to share with college coaches before you play.</p><span class="go">View flyer</span></a>
+    <h3 style="font-size:1.3rem;margin:0 0 14px">Rules &amp; eligibility</h3>
+    <div class="grid g2">
       <a class="card" href="https://www.ncaa.org/eligibility-center/recruiting/" target="_blank" rel="noopener">
         <span class="tag">NCAA</span><h3>Rules &amp; Calendars</h3>
         <p>Recruiting calendars and contact rules by division.</p><span class="go">NCAA recruiting</span></a>
@@ -266,8 +280,8 @@
         <span class="tag">NCAA</span><h3>NCAA Eligibility Center</h3>
         <p>Register for D1 and D2 eligibility, separate from your school.</p><span class="go">Register</span></a>
       <a class="card" href="https://play.mynaia.org/" target="_blank" rel="noopener">
-        <span class="tag">NAIA</span><h3>PlayNAIA</h3>
-        <p>The NAIA eligibility center for players considering NAIA schools.</p><span class="go">PlayNAIA</span></a>
+        <span class="tag">NAIA</span><h3>Play NAIA</h3>
+        <p>The NAIA eligibility center for players considering NAIA schools.</p><span class="go">Play NAIA</span></a>
       <a class="card" href="https://rlopezcoaching.com/" target="_blank" rel="noopener">
         <span class="tag">Education</span><h3>Recruiting Education</h3>
         <p>Recruiting education with R. Lopez Coaching.</p><span class="go">Learn more</span></a>
@@ -285,6 +299,18 @@
     </div>
     <div class="tabs" role="tablist" aria-label="Grade level"></div>
     <div id="panels"></div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section id="events">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Showcases &amp; tournaments</div>
+      <h2>Events</h2>
+      <p>Flyers, Instagram templates and coach information for each event. Check back as new materials are added.</p>
+    </div>
+    <div class="events" id="events-list"></div>
   </div>
 </section>
 
@@ -383,6 +409,47 @@
   </div>
 </footer>
 
+<script>
+/* ---------------------------------------------------------------
+   EVENTS: edit this list to add or change events and links.
+   - Add links to an event by adding { type, label, url } lines.
+     type is the small label above the link (e.g. Flyer, Schedule).
+   - Leave links empty ([]) to show "coming soon".
+   - Set featured:true for the next big event (shown full width).
+   - when: dates/location text; leave "" to hide.
+---------------------------------------------------------------- */
+var EVENTS = [
+  { name:"Best Of Cup", featured:true, badge:"Upcoming", when:"", links:[
+      { type:"Flyer", label:"Best Of Cup flyer", url:"https://canva.link/aftz6909kcpqaw1" },
+      { type:"Instagram", label:"Instagram post template", url:"https://canva.link/p56mbr45u1ohk85" }
+  ]},
+  { name:"Penn Fusion Winter Showcase", when:"", links:[] },
+  { name:"Jefferson Cup", when:"", links:[] },
+  { name:"Girls Academy Spring Showcase", when:"", links:[] },
+  { name:"Girls Academy Summer Showcase", when:"", links:[] }
+];
+</script>
+<script>
+(function(){
+  var list = document.getElementById("events-list");
+  function esc(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+  EVENTS.forEach(function(ev){
+    var el = document.createElement("article");
+    el.className = "event" + (ev.featured ? " featured" : "");
+    var html = '<div class="event-top"><h3>'+esc(ev.name)+'</h3>'+(ev.badge?'<span class="badge">'+esc(ev.badge)+'</span>':'')+'</div>';
+    if(ev.when) html += '<p class="when">'+esc(ev.when)+'</p>'; else html += '<div style="height:10px"></div>';
+    if(ev.links && ev.links.length){
+      html += '<ul class="elinks">'+ev.links.map(function(l){
+        return '<li><a class="elink" href="'+esc(l.url)+'" target="_blank" rel="noopener"><span>'+(l.type?'<small>'+esc(l.type)+'</small>':'')+esc(l.label)+'</span></a></li>';
+      }).join("")+'</ul>';
+    } else {
+      html += '<p class="soon">Flyer, Instagram template and coach information coming soon.</p>';
+    }
+    el.innerHTML = html;
+    list.appendChild(el);
+  });
+})();
+</script>
 <script>
 (function(){
   var DATA = [

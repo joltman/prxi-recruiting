@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>College Recruiting Hub | Penn Rising XI U15 Girls Academy</title>
+<meta name="description" content="Penn Rising XI U15 Girls Academy college soccer recruiting resources: checklists, timeline, school search tools, showcase playbook and templates.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sand:#DBD19F;
+    --gold:#EFD171;
+    --sky:#8CC5E7;
+    --blue:#4698C7;
+    --black:#0b0d0c;
+    --cream:#F7F3E3;
+    --paper:#FFFFFF;
+    --ink:#111413;
+    --muted:#4b524f;
+    --radius:18px;
+    --display:'Oswald','Arial Narrow',Impact,sans-serif;
+    --body:'Archivo',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:76px}
+  body{margin:0;font-family:var(--body);color:var(--ink);background:var(--cream);line-height:1.55;font-size:17px}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+  h1,h2,h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.02em;line-height:1.05;margin:0}
+
+  /* Header */
+  .nav{position:sticky;top:0;z-index:50;background:var(--black);border-bottom:3px solid var(--gold)}
+  .nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--paper);font-family:var(--display);text-transform:uppercase;letter-spacing:.04em;font-size:1.1rem;white-space:nowrap}
+  .brand img{width:40px;height:40px}
+  .brand b{color:var(--sky);font-weight:600}.brand span{color:var(--gold)}
+  .nav nav{margin-left:auto}
+  .nav ul{display:flex;gap:4px;list-style:none;margin:0;justify-content:flex-start;padding:0;overflow-x:auto;scrollbar-width:none}
+  .nav ul::-webkit-scrollbar{display:none}
+  .nav li a{display:block;padding:8px 12px;border-radius:999px;color:var(--sand);text-decoration:none;font-weight:600;font-size:.88rem;white-space:nowrap}
+  .nav li a:hover,.nav li a:focus-visible{background:var(--gold);color:var(--black);outline:none}
+
+  /* Hero */
+  .hero{background:var(--black);color:var(--paper);position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(900px 420px at 85% 20%,rgba(140,197,231,.28),transparent 60%),
+    radial-gradient(700px 380px at 10% 110%,rgba(239,209,113,.22),transparent 60%);pointer-events:none}
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding:64px 0 72px}
+  .eyebrow{display:inline-block;background:var(--gold);color:var(--black);font-weight:700;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:18px}
+  .hero h1{font-size:clamp(2.6rem,6.2vw,4.8rem)}
+  .hero h1 .a{color:var(--sky)}.hero h1 .b{color:var(--gold)}
+  .hero p.lead{font-size:1.2rem;color:#e9e5cf;max-width:34em;margin:18px 0 28px}
+  .tagline{font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;color:var(--sand);font-size:1.05rem;margin-bottom:28px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:.98rem;border:2px solid transparent;transition:transform .15s,background .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-gold{background:var(--gold);color:var(--black)}
+  .btn-gold:hover{background:#f6dc8b}
+  .btn-ghost{border-color:var(--sky);color:var(--sky)}
+  .btn-ghost:hover{background:var(--sky);color:var(--black)}
+  .hero-logo{height:auto;justify-self:center;width:min(340px,80%);filter:drop-shadow(0 20px 40px rgba(0,0,0,.55))}
+
+  /* Sections */
+  section{padding:72px 0}
+  .sec-head{margin-bottom:32px;max-width:46em}
+  .sec-head .kicker{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:var(--blue);margin-bottom:8px}
+  .sec-head h2{font-size:clamp(2rem,4.2vw,3rem)}
+  .sec-head p{color:var(--muted);margin:12px 0 0;font-size:1.05rem}
+  .alt{background:var(--paper)}
+  .dark{background:var(--black);color:var(--paper)}
+  .dark .sec-head p{color:#d6d2bb}
+  .dark .sec-head .kicker{color:var(--sky)}
+
+  /* Principles strip */
+  .strip{background:var(--sand);padding:22px 0}
+  .strip .wrap{display:flex;flex-wrap:wrap;gap:10px 36px;justify-content:center;font-family:var(--display);text-transform:uppercase;letter-spacing:.07em;font-size:1.15rem}
+  .strip span::before{content:"★";color:var(--blue);margin-right:10px}
+
+  /* Cards */
+  .grid{display:grid;gap:18px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{display:flex;flex-direction:column;background:var(--paper);border:2px solid var(--black);border-radius:var(--radius);padding:22px;text-decoration:none;box-shadow:6px 6px 0 var(--black);transition:transform .15s,box-shadow .15s;min-height:100%}
+  .card:hover,.card:focus-visible{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--black);outline:none}
+  .card .tag{align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--sky);color:var(--black);margin-bottom:14px}
+  .card.gold .tag{background:var(--gold)}
+  .card.sand .tag{background:var(--sand)}
+  .card h3{font-size:1.45rem;margin-bottom:8px}
+  .card p{margin:0 0 16px;color:var(--muted);font-size:.97rem;flex:1}
+  .card .go{font-weight:700;color:var(--blue);font-size:.95rem}
+  .card .go::after{content:" →"}
+  .alt .card{background:var(--cream)}
+
+  /* Timeline */
+  .tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+  .tab{font-family:var(--display);text-transform:uppercase;letter-spacing:.05em;font-size:1.15rem;padding:10px 20px;border-radius:14px;border:2px solid var(--gold);background:transparent;color:var(--gold);cursor:pointer}
+  .tab small{display:block;font-family:var(--body);font-size:.68rem;letter-spacing:.1em;font-weight:600;opacity:.85}
+  .tab[aria-selected="true"],.tab:hover{background:var(--gold);color:var(--black)}
+  .tab:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+  .panel{background:#161a18;border:2px solid #2b312e;border-radius:var(--radius);padding:26px}
+  .panel[hidden]{display:none}
+  .panel-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;margin-bottom:18px}
+  .panel-top h3{font-size:1.7rem;color:var(--sky)}
+  .progress{font-size:.9rem;color:var(--sand)}
+  .bar{height:8px;width:180px;border-radius:99px;background:#2b312e;overflow:hidden;margin-top:6px}
+  .bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .25s}
+  .tasks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .tasks label{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border-radius:14px;background:#1d2220;cursor:pointer;height:100%;border:2px solid transparent}
+  .tasks label:hover{border-color:var(--blue)}
+  .tasks input{appearance:none;flex:none;width:24px;height:24px;border:2px solid var(--gold);border-radius:7px;margin-top:2px;cursor:pointer;display:grid;place-content:center}
+  .tasks input:checked{background:var(--gold)}
+  .tasks input:checked::after{content:"✓";color:var(--black);font-weight:800;font-size:15px;line-height:1}
+  .tasks input:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+  .tasks b{color:var(--paper);display:block}
+  .tasks span{color:#cfcab0;font-size:.93rem}
+  .tasks input:checked ~ div b{text-decoration:line-through;text-decoration-color:var(--gold);color:#9d9a86}
+  .note{font-size:.85rem;color:#a9a58f;margin-top:14px}
+
+  /* Checklists + showcase */
+  .three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .step{background:var(--cream);border:2px solid var(--black);border-radius:var(--radius);padding:24px}
+  .step .n{display:inline-grid;place-content:center;width:38px;height:38px;border-radius:50%;background:var(--blue);color:var(--paper);font-family:var(--display);font-size:1.2rem;margin-bottom:12px}
+  .step:nth-child(2) .n{background:var(--gold);color:var(--black)}
+  .step:nth-child(3) .n{background:var(--black);color:var(--gold)}
+  .step h3{font-size:1.5rem;margin-bottom:10px}
+  .step ul{margin:0;padding-left:1.15em;color:#2a302d;font-size:.96rem}
+  .step li{margin-bottom:7px}
+  .email-box{margin-top:22px;background:var(--black);color:var(--paper);border-radius:var(--radius);padding:26px;display:grid;grid-template-columns:.8fr 1.2fr;gap:24px}
+  .email-box h3{color:var(--gold);font-size:1.5rem}
+  .email-box p{color:#d6d2bb;margin:8px 0 0;font-size:.95rem}
+  .email-box ul{margin:0;padding-left:1.15em;columns:2;column-gap:28px;font-size:.93rem;color:#ece8d2}
+  .email-box li{margin-bottom:6px;break-inside:avoid}
+
+  /* Rules */
+  .rule-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+  .date-card{background:var(--gold);border:2px solid var(--black);border-radius:var(--radius);padding:28px;box-shadow:6px 6px 0 var(--black)}
+  .date-card .big{font-family:var(--display);font-size:clamp(2.6rem,6vw,4rem);line-height:1;text-transform:uppercase}
+  .date-card p{margin:12px 0 0;font-size:1rem}
+  .date-card ul{margin:14px 0 0;padding-left:1.15em;font-size:.95rem}
+  .remind{background:var(--paper);border:2px solid var(--black);border-radius:var(--radius);padding:26px}
+  .remind h3{font-size:1.4rem;margin-bottom:12px}
+  .remind li{margin-bottom:9px}
+  .remind ul{margin:0;padding-left:1.15em}
+
+  /* Footer */
+  footer{background:var(--black);color:var(--sand);padding:44px 0 36px;border-top:4px solid var(--gold)}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+  footer .id{display:flex;align-items:center;gap:16px}
+  footer img{width:64px}
+  footer .t{font-family:var(--display);text-transform:uppercase;letter-spacing:.05em;font-size:1.3rem;color:var(--paper)}
+  footer small{display:block;color:#a9a58f;max-width:42em}
+  footer a{color:var(--sky)}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;padding:44px 0 52px}
+    .hero-logo{order:-1;width:170px;justify-self:start}
+    .g3,.three,.rule-grid,.email-box{grid-template-columns:1fr}
+    .g2,.tasks{grid-template-columns:1fr}
+    .email-box ul{columns:1}
+    section{padding:52px 0}
+    .brand{flex:none;font-size:.95rem}
+    .brand img{width:34px;height:34px}
+    .nav nav{flex:1;min-width:0}
+    .nav .wrap{gap:12px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+  @media print{.nav,.hero-actions{display:none}section{padding:20px 0}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="logo.png" alt=""><b>Penn</b> <span>Rising XI</span></a>
+    <nav aria-label="Page sections">
+      <ul>
+        <li><a href="#resources">Resources</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#checklists">Checklists</a></li>
+        <li><a href="#showcases">Showcases</a></li>
+        <li><a href="#rules">Rules</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">U15 Girls Academy</span>
+      <h1><span class="a">College</span> <span class="b">Recruiting</span> Hub</h1>
+      <div class="tagline">Your future. Your fit. Your process.</div>
+      <p class="lead">Everything Penn Rising XI players and families need for the college search, in one place. Explore every level of college soccer, build your profile and choose a school where you'd be happy even without soccer. You lead the process. Family and PRXI coaches support you.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#resources">Start with the resources</a>
+        <a class="btn btn-ghost" href="#timeline">See the 4-year timeline</a>
+      </div>
+    </div>
+    <img class="hero-logo" src="logo.png" alt="Penn Rising XI crest" width="340" height="340">
+  </div>
+</div>
+
+<div class="strip" aria-label="Guiding principles">
+  <div class="wrap"><span>Grades first</span><span>Explore all levels</span><span>Own your process</span><span>No expensive service needed</span></div>
+</div>
+
+<!-- RESOURCES -->
+<section id="resources">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">All in one place</div>
+      <h2>Resources</h2>
+      <p>Open the guide first, then use the search tools to build your school list.</p>
+    </div>
+
+    <h3 style="font-size:1.3rem;margin:0 0 14px">Guides &amp; checklists</h3>
+    <div class="grid g3" style="margin-bottom:34px">
+      <a class="card gold" href="https://docs.google.com/document/d/1CXSXdzRdJ9Fh5m72gU3CMkmee8nNVczscELyE5xQhrA/edit" target="_blank" rel="noopener">
+        <span class="tag">Start here</span><h3>PRXI College Recruiting Guide</h3>
+        <p>The one-page overview of the whole process, from 9th grade exploration to 12th grade decisions.</p><span class="go">Open guide</span></a>
+      <a class="card" href="https://docs.google.com/document/d/1Zdb-bAiS-mB6V65cV-bXSseZUK-0RBaj_2YBKvXkMPI/edit" target="_blank" rel="noopener">
+        <span class="tag">Freshman year</span><h3>Freshman Checklist</h3>
+        <p>Build habits, start a 15–25 school list, save footage and learn the rules.</p><span class="go">Open checklist</span></a>
+      <a class="card" href="https://docs.google.com/document/d/1n9ZYGaCo0_f5Jmg7NuJ9Dm9rEMFjw-lNv8OLV4X2gdo/edit" target="_blank" rel="noopener">
+        <span class="tag">Sophomore year</span><h3>Sophomore Checklist</h3>
+        <p>Start emailing coaches, build your highlight video and get ready for June 15.</p><span class="go">Open checklist</span></a>
+    </div>
+
+    <h3 style="font-size:1.3rem;margin:0 0 14px">Find your schools</h3>
+    <div class="grid g2" style="margin-bottom:34px">
+      <a class="card" href="https://experience.arcgis.com/experience/a5c0e085b23b4a82a56cae188289b90f" target="_blank" rel="noopener">
+        <span class="tag">Map tool</span><h3>Interactive College Explorer</h3>
+        <p>Browse colleges on a map and compare size, location and level of soccer.</p><span class="go">Explore colleges</span></a>
+      <a class="card" href="https://docs.google.com/spreadsheets/d/1l_5v-V0x-Qx9GwVfjUnzwa3Xe57ObzgI78xcRTJs0b0/edit" target="_blank" rel="noopener">
+        <span class="tag">Spreadsheet</span><h3>College Soccer Database</h3>
+        <p>Sortable 2026 list of college programs to build and track your target schools.</p><span class="go">Open database</span></a>
+    </div>
+
+    <h3 style="font-size:1.3rem;margin:0 0 14px">Build your profile</h3>
+    <div class="grid g3" style="margin-bottom:34px">
+      <a class="card sand" href="https://docs.google.com/document/d/14iAMpZzL4l1eBFdNhH3Ne9YN8Qu5mKxlCroTy354TKM/edit" target="_blank" rel="noopener">
+        <span class="tag">Guide</span><h3>Soccer Résumé Guide</h3>
+        <p>What to include on your one-page résumé: academics, club, positions, contact and video link.</p><span class="go">Open guide</span></a>
+      <a class="card sand" href="https://docs.google.com/document/d/1gVp1SrJpv8QOMnHDaopao7Hrd2Srl9bSj-AfSScvOuQ/edit" target="_blank" rel="noopener">
+        <span class="tag">Guide</span><h3>Recruiting Video Tips</h3>
+        <p>How to put together a 3–5 minute highlight reel coaches will actually watch.</p><span class="go">Open tips</span></a>
+      <a class="card sand" href="https://canva.link/p56mbr45u1ohk85" target="_blank" rel="noopener">
+        <span class="tag">Canva template</span><h3>Instagram Post Template</h3>
+        <p>Share your schedule and best clips with a clean, consistent look.</p><span class="go">Use template</span></a>
+    </div>
+
+    <h3 style="font-size:1.3rem;margin:0 0 14px">Events, rules &amp; eligibility</h3>
+    <div class="grid g3">
+      <a class="card gold" href="https://canva.link/aftz6909kcpqaw1" target="_blank" rel="noopener">
+        <span class="tag">Showcase</span><h3>Showcase Flyer</h3>
+        <p>Event details to share with college coaches before you play.</p><span class="go">View flyer</span></a>
+      <a class="card" href="https://www.ncaa.org/eligibility-center/recruiting/" target="_blank" rel="noopener">
+        <span class="tag">NCAA</span><h3>Rules &amp; Calendars</h3>
+        <p>Recruiting calendars and contact rules by division.</p><span class="go">NCAA recruiting</span></a>
+      <a class="card" href="https://www.ncaa.org/eligibility-center/register/" target="_blank" rel="noopener">
+        <span class="tag">NCAA</span><h3>NCAA Eligibility Center</h3>
+        <p>Register for D1 and D2 eligibility, separate from your school.</p><span class="go">Register</span></a>
+      <a class="card" href="https://play.mynaia.org/" target="_blank" rel="noopener">
+        <span class="tag">NAIA</span><h3>PlayNAIA</h3>
+        <p>The NAIA eligibility center for players considering NAIA schools.</p><span class="go">PlayNAIA</span></a>
+      <a class="card" href="https://rlopezcoaching.com/" target="_blank" rel="noopener">
+        <span class="tag">Education</span><h3>Recruiting Education</h3>
+        <p>Recruiting education with R. Lopez Coaching.</p><span class="go">Learn more</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline" class="dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Grade by grade</div>
+      <h2>Your 4-year timeline</h2>
+      <p>Pick your grade and check items off as you go. Your progress is saved on this device only.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Grade level"></div>
+    <div id="panels"></div>
+  </div>
+</section>
+
+<!-- CHECKLISTS / SHOWCASE -->
+<section id="showcases" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Showcase playbook</div>
+      <h2>Before, during and after every event</h2>
+      <p>Showcases are where coaches see you play. A little preparation makes them count.</p>
+    </div>
+    <div class="three">
+      <div class="step"><div class="n">1</div><h3>Before</h3>
+        <ul>
+          <li>Review the list of college coaches registered to attend.</li>
+          <li>Identify schools of interest and research their academic and soccer programs.</li>
+          <li>Verify current coaches' names and emails on each athletics website.</li>
+          <li>Send a short, personalized email 1–2 weeks ahead, even if the coach isn't listed as attending.</li>
+          <li>Complete the school's recruiting questionnaire.</li>
+          <li>Check that your video and résumé links work.</li>
+          <li>Prepare physically and mentally to compete.</li>
+        </ul></div>
+      <div class="step"><div class="n">2</div><h3>During</h3>
+        <ul>
+          <li>Focus on your performance and your team, not on which coaches are watching.</li>
+          <li>Show work ethic, communication, competitiveness and coachability.</li>
+          <li>Keep your body language positive after mistakes or substitutions.</li>
+          <li>Coaches evaluate what you do with and without the ball, and how you respond to adversity.</li>
+        </ul></div>
+      <div class="step"><div class="n">3</div><h3>After</h3>
+        <ul>
+          <li>Send brief, personalized follow-up emails to the coaches you contacted.</li>
+          <li>Review your footage and save strong clips for your highlight video.</li>
+          <li>Identify areas of your game to improve.</li>
+          <li>Update your recruiting spreadsheet and school list.</li>
+          <li>Share upcoming playing opportunities with coaches.</li>
+        </ul></div>
+    </div>
+    <div class="email-box">
+      <div>
+        <h3>What goes in your intro email</h3>
+        <p>Keep it brief and personal. Write it yourself, not your parents.</p>
+      </div>
+      <ul>
+        <li>Your name and high school graduation year</li>
+        <li>Penn Rising XI, team, jersey number and positions</li>
+        <li>Event name and location</li>
+        <li>Match dates, kickoff times, opponents and fields</li>
+        <li>Links to your résumé and highlight video</li>
+        <li>A specific reason for your interest in their school</li>
+        <li>An invitation to watch you play</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- RULES -->
+<section id="rules">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Know the rules</div>
+      <h2>Key dates and reminders</h2>
+    </div>
+    <div class="rule-grid">
+      <div class="date-card">
+        <div class="big">June 15</div>
+        <p><strong>After sophomore year,</strong> NCAA Division I and II women's soccer coaches generally can begin direct recruiting conversations with you.</p>
+        <ul>
+          <li>You can email coaches before that date.</li>
+          <li>Don't read silence as lack of interest. Timelines vary by school, division, position and class.</li>
+          <li>Come prepared: updated résumé and video, a researched school list, completed questionnaires, questions for coaches and a family budget.</li>
+        </ul>
+      </div>
+      <div class="remind">
+        <h3>Remember</h3>
+        <ul>
+          <li>Choose a school where you'd be happy even if you weren't playing soccer.</li>
+          <li>You don't need an expensive recruiting service.</li>
+          <li>Talk to coaches yourself. Parents and club coaches support you.</li>
+          <li>A generic ID camp invitation isn't necessarily recruiting interest.</li>
+          <li>A verbal commitment isn't binding. Read agreements before signing.</li>
+          <li>Stay open to D1, D2, D3, NAIA and junior college.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="id">
+      <img src="logo.png" alt="">
+      <div><div class="t">Penn Rising XI &middot; U15 Girls Academy</div><small>Est. 2026. Recruiting rules and calendars change, so always confirm current details with the NCAA, NAIA and each school's athletics website.</small></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var DATA = [
+    {id:"9", label:"9th", sub:"Explore", title:"9th grade: Explore", items:[
+      ["Build your foundation","Prioritize grades, soccer skills, playing time and recovery. Ask PRXI for development feedback."],
+      ["Define your fit","List possible majors, school size, location, campus feel and family budget."],
+      ["Explore all levels","Watch college games and discuss realistic levels with your club coach. Learn recruiting rules by division."],
+      ["Start a school list","Explore 15–25 colleges using the interactive explorer and 2026 database."],
+      ["Save footage","Collect Veo and high school game clips. Keep full matches for future requests."],
+      ["Create a soccer résumé","Make a one-page PDF with player details, academics, contact info and video link."],
+      ["Plan NCAA eligibility","Check courses with your counselor and register separately with the Eligibility Center."],
+      ["Set up soccer social media","Include name, grad year, position, PRXI team, recruiting email and video link."]
+    ]},
+    {id:"10", label:"10th", sub:"Prepare & connect", title:"10th grade: Prepare & connect", items:[
+      ["Create a list of 20–30 schools","Include reach, target and likely-fit options. Check majors, rosters and positional needs."],
+      ["Build a 3–5 minute reel","Best clips first, identify yourself, show decisions and position-specific play. Keep a short intro cut too."],
+      ["Introduce yourself","Email coaches your résumé, video and schedule. Direct recruiting conversations can begin June 15 after sophomore year."],
+      ["Fill out questionnaires","Complete them on each school's athletics website to enter its recruiting database."],
+      ["Track your outreach","School, coach, email date, response, camp or visit, next action and follow-up date."],
+      ["Plan targeted ID camps","Check fit, cost and attending coaches. Email before, introduce yourself and thank them after."],
+      ["Email showcase schedules","Send every school on your list event dates, game times, fields, team name and jersey number. Update any changes."],
+      ["Post with purpose","Share short, best-first clips and showcase schedules. Tag PRXI and email coaches directly."]
+    ]},
+    {id:"11", label:"11th", sub:"Recruit & evaluate", title:"11th grade: Recruit & evaluate", items:[
+      ["Keep communicating","Send new video, academic updates and game or showcase schedules. Prepare for calls."],
+      ["Ask directly","\u201cAre you recruiting my position and graduation year?\u201d \u201cWhat is the next step in the process?\u201d"],
+      ["Evaluate the experience","Watch matches. Ask about playing opportunities, team culture, coaching and academic support."],
+      ["Visit with purpose","D1 official visits, athletics-involved unofficial visits and off-campus contact may begin August 1 before junior year, subject to recruiting calendars."],
+      ["Check affordability","Review admissions standards, aid options and estimated total cost with your family."],
+      ["Finish eligibility steps","D1 and D2 prospects need Academic and Athletics Certification. Monitor tasks and transcripts."],
+      ["Adjust your list","Keep outreach open to new programs and levels if first choices aren't producing interest."],
+      ["Connect your channels","Include your soccer profile in coach emails and keep video links current. Follow program accounts."]
+    ]},
+    {id:"12", label:"12th", sub:"Decide & transition", title:"12th grade: Decide & transition", items:[
+      ["Apply on time","Track recruiting calendars, admissions, scholarship and financial aid deadlines, including FAFSA."],
+      ["Confirm opportunities","Ask what roster status is being offered. Keep contacting schools if you're still seeking a place."],
+      ["Compare written details","Admission, total net cost, aid terms, renewal conditions and soccer opportunity."],
+      ["Make an informed choice","A verbal commitment is not binding. Read agreements and ask questions before signing."],
+      ["Complete certification","Follow NCAA, NAIA or junior college requirements with your future school's guidance."],
+      ["Close enrollment tasks","Confirm admission, deposits, housing and aid. Send your final transcript with graduation proof."],
+      ["Prepare for college","Agree on summer expectations with your coach. Finish school strong and train responsibly."],
+      ["Share responsibly","Confirm commitment details before posting. Thank supporters and keep posts respectful."]
+    ]}
+  ];
+
+  var store = {
+    get:function(k){try{return JSON.parse(localStorage.getItem(k)||"[]")}catch(e){return []}},
+    set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  };
+
+  var tabs = document.querySelector(".tabs"), panels = document.getElementById("panels");
+
+  function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+
+  DATA.forEach(function(g,gi){
+    var t = document.createElement("button");
+    t.className="tab"; t.type="button"; t.setAttribute("role","tab");
+    t.id="tab-"+g.id; t.setAttribute("aria-controls","panel-"+g.id);
+    t.setAttribute("aria-selected", gi===0?"true":"false");
+    t.innerHTML = g.label+"<small>"+g.sub+"</small>";
+    tabs.appendChild(t);
+
+    var saved = store.get("prxi-"+g.id);
+    var p = document.createElement("div");
+    p.className="panel"; p.id="panel-"+g.id; p.setAttribute("role","tabpanel");
+    p.setAttribute("aria-labelledby","tab-"+g.id);
+    if(gi!==0) p.hidden=true;
+    p.innerHTML =
+      '<div class="panel-top"><h3>'+g.title+'</h3><div class="progress"><span class="count"></span><div class="bar"><i></i></div></div></div>'+
+      '<ul class="tasks">'+g.items.map(function(it,i){
+        return '<li><label><input type="checkbox" data-i="'+i+'"'+(saved.indexOf(i)>-1?" checked":"")+'><div><b>'+esc(it[0])+'</b><span>'+esc(it[1])+'</span></div></label></li>';
+      }).join("")+'</ul>'+
+      '<div class="note">Progress is saved in this browser only.</div>';
+    panels.appendChild(p);
+
+    function update(){
+      var boxes = p.querySelectorAll("input"), done=[];
+      boxes.forEach(function(b,i){ if(b.checked) done.push(i); });
+      p.querySelector(".count").textContent = done.length+" of "+boxes.length+" done";
+      p.querySelector(".bar i").style.width = (done.length/boxes.length*100)+"%";
+      store.set("prxi-"+g.id, done);
+    }
+    p.addEventListener("change", update);
+    update();
+  });
+
+  function select(tab){
+    tabs.querySelectorAll(".tab").forEach(function(t){
+      var on = t===tab;
+      t.setAttribute("aria-selected", on);
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    });
+  }
+  tabs.addEventListener("click", function(e){
+    var t = e.target.closest(".tab"); if(t) select(t);
+  });
+  tabs.addEventListener("keydown", function(e){
+    var all = Array.prototype.slice.call(tabs.querySelectorAll(".tab"));
+    var i = all.indexOf(document.activeElement);
+    if(i<0) return;
+    if(e.key==="ArrowRight"||e.key==="ArrowLeft"){
+      var n = all[(i+(e.key==="ArrowRight"?1:all.length-1))%all.length];
+      n.focus(); select(n); e.preventDefault();
+    }
+  });
+})();
+</script>
+</body>
+</html>
